@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="README_cn.md">查看中文版本</a>
+</p>
+
 # Intelligent No-Route Optimizer (for ocserv)
 ### FP-Aware CIDR Compression for China IPv4 Split-Routing
 
